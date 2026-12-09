@@ -12,7 +12,7 @@ function Footer() {
 
         <button className="demo-btn">
           Get a Demo
-          <img src="./public/images/Down.png" alt="Arrow" />
+          <img src="/images/Down.png" alt="Arrow" />
         </button>
       </section>
 
@@ -20,7 +20,7 @@ function Footer() {
       <footer className="footer">
         <div className="footer-company-info">
           <div className="footer-logo">
-            <img src="./public/images/nex.png" alt="Nexcent Logo" />
+            <img src="/images/nex.png" alt="Nexcent Logo" />
             <h2>Nexcent</h2>
           </div>
 
@@ -29,7 +29,7 @@ function Footer() {
 
           <img
             className="social-links"
-            src="./public/images/sl.png"
+            src="/images/sl.png"
             alt="Social media links"
           />
         </div>
@@ -57,7 +57,7 @@ function Footer() {
 
           <div className="email-box">
             <input type="email" placeholder="Your email address" />
-            <img src="./public/images/Vector.png" alt="Send" />
+            <img src="/images/Vector.png" alt="Send" />
           </div>
         </div>
       </footer>

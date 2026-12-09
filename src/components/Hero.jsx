@@ -20,13 +20,13 @@ function Hero() {
 
       <div className="hero-image">
         <img
-          src="./public/images/illus.png"
+          src="/images/illus.png"
           alt="Hero Illustration"
         />
       </div>
 
       <div className="hero-dots">
-        <img src="./public/images/Dot.png" alt="Slide indicators" />
+        <img src="/images/Dot.png" alt="Slide indicators" />
       </div>
     </section>
 
@@ -39,7 +39,7 @@ function Hero() {
         </p>
 
         <div className="client-logos">
-          <img src="./public/images/clogo.png" alt="Client Logos" />
+          <img src="/images/clogo.png" alt="Client Logos" />
         </div>
       </section>
 
@@ -55,7 +55,7 @@ function Hero() {
 
         <div className="community-cards">
           <div className="community-card">
-            <img src="./public/images/icon.png" alt="Membership Organisations" />
+            <img src="/images/icon.png" alt="Membership Organisations" />
 
             <h3>Membership Organisations</h3>
 
@@ -66,7 +66,7 @@ function Hero() {
           </div>
 
           <div className="community-card">
-            <img src="./public/images/icon1.png" alt="National Associations" />
+            <img src="/images/icon1.png" alt="National Associations" />
 
             <h3>National Associations</h3>
 
@@ -77,7 +77,7 @@ function Hero() {
           </div>
 
           <div className="community-card">
-            <img src="./public/images/icon2.png" alt="Clubs And Groups" />
+            <img src="/images/icon2.png" alt="Clubs And Groups" />
 
             <h3>Clubs And Groups</h3>
 

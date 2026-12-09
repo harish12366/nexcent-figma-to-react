@@ -4,7 +4,7 @@ function Body() {
     <>
     <section className="body-section">
       <div className="body-image">
-        <img src="./public/images/body1.png" alt="Pixelgrade Illustration" />
+        <img src="/images/body1.png" alt="Pixelgrade Illustration" />
       </div>
 
       <div className="body-content">
@@ -42,7 +42,7 @@ function Body() {
        
         <div className="statistics-grid">
         <div className="stat-item">
-            <img src="./public/images/c1.png" alt="Members icon" />
+            <img src="/images/c1.png" alt="Members icon" />
             <div>
             <h3>2,245,341</h3>
             <p>Members</p>
@@ -50,7 +50,7 @@ function Body() {
         </div>
 
         <div className="stat-item">
-            <img src="./public/images/c2.png" alt="Clubs icon" />
+            <img src="/images/c2.png" alt="Clubs icon" />
             <div>
             <h3>46,328</h3>
             <p>Clubs</p>
@@ -58,7 +58,7 @@ function Body() {
         </div>
 
         <div className="stat-item">
-            <img src="./public/images/c3.png" alt="Event Bookings icon" />
+            <img src="/images/c3.png" alt="Event Bookings icon" />
             <div>
             <h3>828,867</h3>
             <p>Event Bookings</p>
@@ -66,7 +66,7 @@ function Body() {
         </div>
 
         <div className="stat-item">
-            <img src="./public//images/c4.png" alt="Payments icon" />
+            <img src="/images/c4.png" alt="Payments icon" />
             <div>
             <h3>1,926,436</h3>
             <p>Payments</p>
@@ -82,7 +82,7 @@ function Body() {
 <section className="body2-section">
 
   <div className="body2-image">
-    <img src="./public/images/mob.png" alt="Footer Design Illustration" />
+    <img src="/images/mob.png" alt="Footer Design Illustration" />
   </div>
 
   <div className="body2-content">
@@ -113,7 +113,7 @@ function Body() {
       <section className="testimonial">
 
         <div className="testimonial-image">
-          <img src="./public/images/cus.png" alt="Customer" />
+          <img src="/images/cus.png" alt="Customer" />
         </div>
 
         <div className="testimonial-content">
@@ -141,11 +141,11 @@ function Body() {
           </p>
 
           <div className="testimonial-bottom">
-            <img src="./public/images/cus1.png" alt="Customer logos" />
+            <img src="/images/cus1.png" alt="Customer logos" />
 
             <div className="meet-customers">
               <span>Meet all customers</span>
-              <img src="./public/images/right.png" alt="Arrow" />            </div>
+              <img src="/images/right.png" alt="Arrow" />            </div>
           </div>
 
         </div>
@@ -166,7 +166,7 @@ function Body() {
 
     {/* Card 1 */}
     <div className="blog-card">
-      <img src="./public/images/i1.png" alt="Blog 1" />
+      <img src="/images/i1.png" alt="Blog 1" />
 
       <div className="blog-card-content">
         <h3>
@@ -174,14 +174,14 @@ function Body() {
         </h3>
         <div className="read-more">
           <span>Readmore</span>
-          <img src="./public/images/Right.png" alt="Arrow" />
+          <img src="/images/Right.png" alt="Arrow" />
         </div>
       </div>
     </div>
 
     {/* Card 2 */}
     <div className="blog-card">
-      <img src="./public/images/i2.png" alt="Blog 2" />
+      <img src="/images/i2.png" alt="Blog 2" />
 
       <div className="blog-card-content">
         <h3>
@@ -189,14 +189,14 @@ function Body() {
         </h3>
         <div className="read-more">
           <span>Readmore</span>
-          <img src="./public/images/Right.png" alt="Arrow" />
+          <img src="/images/Right.png" alt="Arrow" />
         </div>
       </div>
     </div>
 
     {/* Card 3 */}
     <div className="blog-card">
-      <img src="./public/images/i3.png" alt="Blog 3" />
+      <img src="/images/i3.png" alt="Blog 3" />
 
       <div className="blog-card-content">
         <h3>
@@ -204,7 +204,7 @@ function Body() {
         </h3>
         <div className="read-more">
           <span>Readmore</span>
-          <img src="./public/images/Right.png" alt="Arrow" />
+          <img src="/images/Right.png" alt="Arrow" />
         </div>
       </div>
     </div>

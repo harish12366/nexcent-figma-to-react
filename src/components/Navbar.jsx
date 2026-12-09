@@ -7,7 +7,7 @@ function Navbar() {
   return (
     <nav className="navbar">
       <div className="navbar-logo">
-        <img src="./public/images/s.png" alt="Nexcent Logo" />
+        <img src="/images/s.png" alt="Nexcent Logo" />
         <h2>Nexcent</h2>
       </div>
 
