@@ -1,16 +1,41 @@
-# React + Vite
+# Nexcent – Figma to React
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive landing page recreated from a Figma design using React.js and custom CSS.
 
-Currently, two official plugins are available:
+## Project Overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+This project was developed as part of **Task 03 – Figma to React**. The main objective was to learn how to understand a Figma design and convert it into a functional, responsive React application.
 
-## React Compiler
+I recreated the provided landing page design by building reusable React components and styling them with custom CSS.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Features
 
-## Expanding the ESLint configuration
+- Figma design recreation
+- Reusable React components
+- Custom CSS styling
+- Responsive layout for desktop, laptop, tablet, and mobile
+- Responsive navigation menu
+- Clean and structured component organization
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Technologies Used
+
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Vite
+
+## What I Learned
+
+- Understanding Figma layouts and design specifications
+- Converting Figma UI designs into React components
+- Creating reusable components
+- Working with Flexbox and CSS Grid
+- Implementing responsive designs using CSS media queries
+- Improving UI alignment, spacing, and typography
+- Debugging responsive layout issues
+
+
+Harish Ragavendar
+
+This project helped me gain practical experience in translating Figma designs into responsive React applications.
